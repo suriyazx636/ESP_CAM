@@ -12,8 +12,8 @@
 // If you set HOSTNAME and your router supports mDNS, you can access
 // the camera at http://{HOSTNAME}.local
 
-#define WIFI_SSID "Mi_WiFi"
-#define WIFI_PASS "a1b2c3d4e5"
+#define WIFI_SSID "Your WiFi"
+#define WIFI_PASS "password"
 #define HOSTNAME "esp32cam"
 
                            
@@ -28,7 +28,7 @@ using eloq::viz::collectionServer;
 
 void setup() {
     delay(3000);
-    Serial.begin(57600);
+    Serial.begin(115200);
     Serial.println("___IMAGE COLLECTION SERVER___");
 
     // camera settings
